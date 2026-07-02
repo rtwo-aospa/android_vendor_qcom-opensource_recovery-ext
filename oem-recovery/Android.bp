@@ -42,6 +42,7 @@ cc_library {
     ],
     cflags: [
         "-Wall",
+        "-D_GENERIC_KERNEL_HEADERS",
         "-Wno-unused-parameter",
     ],
     sanitize: {
